@@ -4,92 +4,6 @@
       "errors": [
         "Deniz Bonus: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.bonusdenizbank.com/bonus-kampanyalari\nCall log:\nnavigating to \"https://www.bonusdenizbank.com/bonus-kampanyalari\", waiting until \"domcontentloaded\"\n"
       ],
-      "excel_rows": 1323,
-      "new": 4,
-      "sent": true,
-      "stats": {
-        "Akbank": {
-          "bootstrap": false,
-          "new": 0,
-          "scraped": 121
-        },
-        "DenizBank": {
-          "bootstrap": false,
-          "new": 0,
-          "scraped": 58
-        },
-        "Enpara.com": {
-          "bootstrap": false,
-          "new": 0,
-          "scraped": 24
-        },
-        "Garanti BBVA": {
-          "bootstrap": false,
-          "new": 0,
-          "scraped": 16
-        },
-        "Getir Finans": {
-          "bootstrap": false,
-          "new": 2,
-          "scraped": 10
-        },
-        "Halkbank": {
-          "bootstrap": false,
-          "new": 0,
-          "scraped": 6
-        },
-        "Maximum (İş Bankası Kart)": {
-          "bootstrap": false,
-          "new": 1,
-          "scraped": 635
-        },
-        "QNB": {
-          "bootstrap": false,
-          "new": 0,
-          "scraped": 1
-        },
-        "QNB Kart": {
-          "bootstrap": false,
-          "new": 0,
-          "scraped": 13
-        },
-        "TEB": {
-          "bootstrap": true,
-          "new": 0,
-          "scraped": 0
-        },
-        "VakıfBank (Vakıfkart)": {
-          "bootstrap": false,
-          "new": 0,
-          "scraped": 12
-        },
-        "World (Yapı Kredi Kart)": {
-          "bootstrap": false,
-          "new": 1,
-          "scraped": 6
-        },
-        "Yapı Kredi": {
-          "bootstrap": false,
-          "new": 0,
-          "scraped": 2
-        },
-        "Ziraat Bankası": {
-          "bootstrap": false,
-          "new": 0,
-          "scraped": 3
-        },
-        "İş Bankası": {
-          "bootstrap": false,
-          "new": 0,
-          "scraped": 47
-        }
-      },
-      "ts": "2026-10-12T15:07:36+00:00"
-    },
-    {
-      "errors": [
-        "Deniz Bonus: Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.bonusdenizbank.com/bonus-kampanyalari\nCall log:\nnavigating to \"https://www.bonusdenizbank.com/bonus-kampanyalari\", waiting until \"domcontentloaded\"\n"
-      ],
       "excel_rows": 1324,
       "new": 1,
       "sent": true,
@@ -5284,6 +5198,88 @@
         }
       },
       "ts": "2026-12-13T21:15:12+00:00"
+    },
+    {
+      "errors": [
+        "İş Bankası: Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.isbank.com.tr/kampanyalar\nCall log:\nnavigating to \"https://www.isbank.com.tr/kampanyalar\", waiting until \"domcontentloaded\"\n",
+        "Maximum (İş Bankası Kart): Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.maximum.com.tr/kampanyalar\nCall log:\nnavigating to \"https://www.maximum.com.tr/kampanyalar\", waiting until \"domcontentloaded\"\n"
+      ],
+      "excel_rows": 1761,
+      "new": 5,
+      "sent": true,
+      "stats": {
+        "Akbank": {
+          "bootstrap": false,
+          "new": 1,
+          "scraped": 124
+        },
+        "Deniz Bonus": {
+          "bootstrap": false,
+          "new": 0,
+          "scraped": 91
+        },
+        "DenizBank": {
+          "bootstrap": false,
+          "new": 0,
+          "scraped": 64
+        },
+        "Enpara.com": {
+          "bootstrap": false,
+          "new": 0,
+          "scraped": 27
+        },
+        "Garanti BBVA": {
+          "bootstrap": false,
+          "new": 0,
+          "scraped": 17
+        },
+        "Getir Finans": {
+          "bootstrap": false,
+          "new": 2,
+          "scraped": 10
+        },
+        "Halkbank": {
+          "bootstrap": false,
+          "new": 0,
+          "scraped": 6
+        },
+        "QNB": {
+          "bootstrap": false,
+          "new": 0,
+          "scraped": 3
+        },
+        "QNB Kart": {
+          "bootstrap": false,
+          "new": 0,
+          "scraped": 13
+        },
+        "TEB": {
+          "bootstrap": true,
+          "new": 0,
+          "scraped": 0
+        },
+        "VakıfBank (Vakıfkart)": {
+          "bootstrap": false,
+          "new": 0,
+          "scraped": 11
+        },
+        "World (Yapı Kredi Kart)": {
+          "bootstrap": false,
+          "new": 0,
+          "scraped": 6
+        },
+        "Yapı Kredi": {
+          "bootstrap": false,
+          "new": 2,
+          "scraped": 19
+        },
+        "Ziraat Bankası": {
+          "bootstrap": false,
+          "new": 0,
+          "scraped": 0
+        }
+      },
+      "ts": "2026-12-15T01:20:57+00:00"
     }
   ],
   "seen": {
@@ -5297,7 +5293,7 @@
     },
     "0070303a6ce82fe86a2a": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Tl Mevduatiniza Hos Geldin Faizi",
@@ -5337,7 +5333,7 @@
     },
     "0147867c972c1c8f334b": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Akbanklı Kadınlar Platformu’na Ücretsiz Mamografi ve Smear Testi",
@@ -5345,7 +5341,7 @@
     },
     "01c2203d256020f77b71": {
       "first_seen": "2026-12-02T01:53:54+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "VakıfBank (Vakıfkart)",
       "title": "Seçili e-ticaret alışverişlerinize 600 TL Worldpuan!",
@@ -5369,7 +5365,7 @@
     },
     "024c51a63b845d0abd83": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Inditex mağazalarında 1.000 TL MaxiPuan!",
@@ -5457,7 +5453,7 @@
     },
     "0387bc7c5526bbb6c10b": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "Birikim hesabınıza +%2,00 ek faiz oranı!",
@@ -5497,7 +5493,7 @@
     },
     "03b8a77f398d58fe380b": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Garanti BBVA",
       "title": "Musteri Ol Genclik Bankaciligi Kampanyasi",
@@ -5505,7 +5501,7 @@
     },
     "03e29ffeda953053186d": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Stradivarius mağazalarında vade farksız 6 taksit!",
@@ -5513,7 +5509,7 @@
     },
     "03ed7ea890e448ae5bab": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Ilk Kart Basvurunuza Faizsiz Taksitli Nakit Avans Firsati",
@@ -5521,7 +5517,7 @@
     },
     "043c9cd1ad3b2446919d": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Marks & Spencer'da Vade Farksız 6 taksit!",
@@ -5529,7 +5525,7 @@
     },
     "0496c20fb68e94706f02": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Hepsipay Ile Denizbank Musterisi Olacaklara Ozel Nakit Firsati",
@@ -5553,7 +5549,7 @@
     },
     "04e2a8efd0d599f3dae1": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "KIKO Milano'da 400 TL MaxiPuan!",
@@ -5577,7 +5573,7 @@
     },
     "052ec68ef96549b19bff": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Flying Tiger’da 150 TL MaxiPuan!",
@@ -5617,7 +5613,7 @@
     },
     "061fd121899839163e08": {
       "first_seen": "2026-12-12T21:57:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Yapı Kredi",
       "title": "35 yıl önce World doğdu. İlk defa YK1991 kodu ile Yapı Kredi'li olup kredi kartı çıkaranlar için fiyatlar 35 yıl geri dönüyor!",
@@ -5657,7 +5653,7 @@
     },
     "0680cdd2fd0a97519050": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı Altın Seviye Sigorta Avantajı",
@@ -5673,7 +5669,7 @@
     },
     "06f5844a4371143e966b": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Istanbul Ciceklerinde Indirim Firsati",
@@ -5705,7 +5701,7 @@
     },
     "076738ff095d30ac3be9": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Halkbank",
       "title": "Detaylı Bilgi",
@@ -5721,7 +5717,7 @@
     },
     "07bbe25bcd92a5f9bd8a": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Vadeli Mevduat Kampanyası",
@@ -5737,7 +5733,7 @@
     },
     "080ee0de0462b3429283": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Akbank Mobil Akbank Mobil’e özel Lazika’da %20 indirim Son Gün 31 Aralık 2026",
@@ -5753,7 +5749,7 @@
     },
     "082320cb63d8c02d5524": {
       "first_seen": "2026-12-12T21:57:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Yapı Kredi",
       "title": "Mobil Uygulama İndir",
@@ -5841,7 +5837,7 @@
     },
     "099793f254a3ba607d75": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Nine West'te Peşin Fiyatına 6 taksit fırsatı!",
@@ -5865,7 +5861,7 @@
     },
     "0a22e0e4337291ca596f": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Garanti BBVA",
       "title": "Musteri Ol Dyson Kampanyasi",
@@ -5929,7 +5925,7 @@
     },
     "0b6847ce23be4b69655e": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Oyun Platformları Kampanyası",
@@ -5945,7 +5941,7 @@
     },
     "0c7bb38a3c6a2e5462b8": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Son Dakika Koltuğum Kampanyası",
@@ -5985,7 +5981,7 @@
     },
     "0d746c13ee0cdaa9f2b6": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Under Armour'da Vade Farksız 6 taksit fırsatı!",
@@ -5993,7 +5989,7 @@
     },
     "0d8f37d8392774000b18": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Zara Mağazalarında Vade Farksız 6 taksit!",
@@ -6009,7 +6005,7 @@
     },
     "0d97a3331fb33c64ac08": {
       "first_seen": "2026-11-01T13:03:33+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Davet Et Kazan Akbanklı yakınlarınızı Axess’e davet edin Son Gün 30 Kasım 2026 Yeni",
@@ -6017,7 +6013,7 @@
     },
     "0da0e307631544497919": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Totalenergies Istasyonlarinda Yakitmatikte Indirim",
@@ -6033,7 +6029,7 @@
     },
     "0de5220631ce60c7d329": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Kredi Kartı 10 adet iPhone 17 Pro Max Çekiliş Kampanyası Son Gün 18 Ekim 2026 Yeni",
@@ -6041,7 +6037,7 @@
     },
     "0e011ddd685040ac6624": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "%0 faiz oranıyla 100.000 TL’ye varan nakit fırsatı",
@@ -6097,7 +6093,7 @@
     },
     "0f3f1c408a9ec87caf30": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Enterprise Arac Kiralama",
@@ -6121,7 +6117,7 @@
     },
     "0f6c02adbd2a05358e8c": {
       "first_seen": "2026-11-02T15:25:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Garanti BBVA",
       "title": "Musteri Ol Kasim Ayi Indirim Gunleri Kampanyasi",
@@ -6191,9 +6187,17 @@
       "title": "OXXO’da 500 TL değerinde ParaPuan ve 5 taksit!",
       "url": "https://www.qnbcard.com.tr/kampanyalar/oxxoda-500-tl-degerinde-parapuan-ve-5-taksit-43627"
     },
+    "109d9ffabb187f81d59b": {
+      "first_seen": "2026-12-15T01:17:48+00:00",
+      "last_seen": "2026-12-15T01:20:57+00:00",
+      "notified": true,
+      "source": "Akbank",
+      "title": "Esnaf Davet Et Kazan",
+      "url": "https://www.akbank.com/kampanyalar/esnaf-davet-et-kazan"
+    },
     "10c515c2c85e6684335a": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Garanti BBVA",
       "title": "Faizsiz Kredi Kampanyasi",
@@ -6209,7 +6213,7 @@
     },
     "113acf002dea03dfeb2a": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Getir Finans",
       "title": "hesap kartınla amazon prime harcamana %20 anında nakit iade son gün: 31 Ağustos 2026",
@@ -6217,7 +6221,7 @@
     },
     "1145e782eb710df785f5": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Mepas Hizmet Noktalarindan Tarimsal Elektrik Faturasi Odemelerine 4 Aya Varan Vade",
@@ -6257,7 +6261,7 @@
     },
     "119c7a70ff57f2e7f558": {
       "first_seen": "2026-12-12T21:57:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Yapı Kredi",
       "title": "1-31 Aralık 2026 tarihleri arasında yakınlarınızı Yapı Kredi Mobil'e davet edin, yüzlerce puan kazanın! Yapı Kredi Mobil'den Yapı Kredi müşterisi olan her yakınınız için 100 TL puan, Yapı Kredi'den işlem gerçekleştiren h",
@@ -6297,7 +6301,7 @@
     },
     "11db4ecc184a9ddbe7f3": {
       "first_seen": "2026-12-07T18:59:43+00:00",
-      "last_seen": "2026-12-10T22:20:18+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "VakıfBank (Vakıfkart)",
       "title": "TROY ile PTTAVM.com’dan alışverişlerinize 1.000 TL indirim!",
@@ -6345,7 +6349,7 @@
     },
     "12424b0b5e8dca379b18": {
       "first_seen": "2026-09-01T11:31:41+00:00",
-      "last_seen": "2026-12-07T18:59:43+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "VakıfBank (Vakıfkart)",
       "title": "Masterpass ile Mobilet'te Mutlu Pazartesiler",
@@ -6369,7 +6373,7 @@
     },
     "12c2c3e6454258a56b2e": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Garanti BBVA",
       "title": "Musteri Ol Starbucks Kampanyasi",
@@ -6377,7 +6381,7 @@
     },
     "12c76b18581703c52a16": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Market alışverişlerinize 750 TL MaxiPuan Fırsatı!",
@@ -6433,7 +6437,7 @@
     },
     "1451aa69d568bba703f7": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Acik Bankacilik Ile Eft Havale Ucreti Yok",
@@ -6481,7 +6485,7 @@
     },
     "155c86049e79de922b5f": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "WinWin Kredi Kampanyası",
@@ -6545,7 +6549,7 @@
     },
     "17681e1b4a72d27bb231": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Nine West'te 300 TL MaxiPuan!",
@@ -6585,7 +6589,7 @@
     },
     "183bc14a9dd2844493a3": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı ile Nota Çiçek’te İndirim",
@@ -6593,7 +6597,7 @@
     },
     "1856c47a4db691b36950": {
       "first_seen": "2026-11-02T15:25:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "World (Yapı Kredi Kart)",
       "title": "Silver Logolu Mastercardiniza Ozel Istanbul Havalimaninda Ucretsiz Iga Fast Trackhizli Gecis",
@@ -6617,7 +6621,7 @@
     },
     "1889e8e5bc18a7bb069d": {
       "first_seen": "2026-11-24T17:25:17+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Üniversiteli Akbanklı Üniversiteli Akbanklılara Özel, KYK Yurt Ödemelerinde %50 İade Son Gün 31 Aralık 2026",
@@ -6665,7 +6669,7 @@
     },
     "193de852e8b7fb20aabf": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Yesil Bir Gelecek Icin",
@@ -6697,7 +6701,7 @@
     },
     "19ea42aab1316a17458b": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "E-Ticaret Alışverişlerinizde 1.000 TL'ye Varan MaxiPuan!",
@@ -6713,7 +6717,7 @@
     },
     "1a597478105cd602272d": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilden Akbanklı Olanlara 1 Aylık TOD Süperlig Kampanyası Son Gün 31 Ağustos 2026 Yeni",
@@ -6857,7 +6861,7 @@
     },
     "1c0cbcf4ca4d12242ce4": {
       "first_seen": "2026-11-12T15:02:53+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Wings Wings Çekilis Kampanyası Son Gün 17 Ocak 2027 Yeni",
@@ -6881,7 +6885,7 @@
     },
     "1cd9ac64c31b45f3e44d": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "%0 faiz oranlı Taksitli Artı Para fırsatı",
@@ -7001,7 +7005,7 @@
     },
     "1f21891845a9cb35c179": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Dolu Dolu 3000 Tl Maxipuan",
@@ -7017,7 +7021,7 @@
     },
     "1f3f00f865005ba693a3": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Nustille Saglikli Secimlere Indirim",
@@ -7089,7 +7093,7 @@
     },
     "20de7f01ef75854debd9": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Tumi'de Peşin Fiyatına 6 taksit!",
@@ -7097,7 +7101,7 @@
     },
     "20ead32533f6e9fdf1f1": {
       "first_seen": "2026-12-12T21:57:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Yapı Kredi",
       "title": "Yapı Kredi Mobil'den SKYISTHELIMIT koduyla müşteri olanlar gittikleri mesafe kadar indirim kazanabilecekler.",
@@ -7105,7 +7109,7 @@
     },
     "21239c12b68f2ba63c4b": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı Tiktak Kampanyası",
@@ -7145,7 +7149,7 @@
     },
     "218464500d97c11866a0": {
       "first_seen": "2026-11-09T15:50:52+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Enpara.com",
       "title": "Encard Genc Tavsiye Kampanyasi",
@@ -7193,7 +7197,7 @@
     },
     "22e2fe16c94f63efeecf": {
       "first_seen": "2026-11-02T15:25:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "World (Yapı Kredi Kart)",
       "title": "Silver Logolu Mastercardiniza Ozel Istanbul Havalimaninda Ucretsiz Buggy Hizmeti",
@@ -7321,11 +7325,19 @@
     },
     "24fa11d3c87c9556e5a0": {
       "first_seen": "2026-09-01T11:31:41+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Getir Finans",
       "title": "hesap kartınla chatgpt veya claude harcamana anında %20 nakit iade! son gün: 30 Eylül 2026",
       "url": "https://www.getirfinans.com/kampanyalar/chatgpt-claude-nakit-iade"
+    },
+    "254a2e6fd6cc1a79e6de": {
+      "first_seen": "2026-12-15T01:17:48+00:00",
+      "last_seen": "2026-12-15T01:20:57+00:00",
+      "notified": true,
+      "source": "Yapı Kredi",
+      "title": "BILETCOM2000 koduyla Yapı Kredi Mobil’den müşteri olun, kartınızla yapacağınız ilk Bilet.com harcamasında 2.000 TL’ye varan iade kazanın!",
+      "url": "https://www.yapikredi.com.tr/kampanyalar/bireysel/bilet-com-2000-tl-indirim"
     },
     "2595ff58523ab9f1c6d1": {
       "first_seen": "2026-08-19T06:58:02+00:00",
@@ -7345,7 +7357,7 @@
     },
     "25c79a5f7a8b235d67fe": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Bilet.com otel indirimi Akbank Mobil’de",
@@ -7385,7 +7397,7 @@
     },
     "265bdf04411d97582e68": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Tamamlayıcı Sağlık Sigortası Kampanyası",
@@ -7393,7 +7405,7 @@
     },
     "26643291c125d92ee226": {
       "first_seen": "2026-10-01T12:55:16+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Getir Finans",
       "title": "Samsonite’ta peşin fiyatına 6 taksit son gün: 31 Aralık 2026",
@@ -7409,7 +7421,7 @@
     },
     "26bde256a7fcabc25611": {
       "first_seen": "2026-12-12T21:57:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Yapı Kredi",
       "title": "Markanızı kurdunuz ama isim haklarını aldınız mı? Markanızı tescil ettirmek için hemen başvurunuzu yapın, süreci Mükellef ile takip edin. 10.999 TL tutarındaki bu hizmetten ücretsiz faydalanmak için Yapı Kredi Mobil'den ",
@@ -7449,7 +7461,7 @@
     },
     "26f7e4ba8cbbfd2debe3": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Emek Yem Alimlarinda 6 Aya Varan Vade",
@@ -7489,7 +7501,7 @@
     },
     "27ef1324e58fa8924926": {
       "first_seen": "2026-09-17T11:27:11+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Arkadasinizi Davet Edin Kazanin",
@@ -7593,7 +7605,7 @@
     },
     "2a691da1c68698ab8558": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Mediamarkt’ta peşin fiyatına 9 taksit fırsatı!",
@@ -7625,7 +7637,7 @@
     },
     "2acca1fa57a8b40f8b4b": {
       "first_seen": "2026-08-22T06:53:47+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "World (Yapı Kredi Kart)",
       "title": "Mudoda Pesin Fiyatina 8 Aya Varan Taksit",
@@ -7641,7 +7653,7 @@
     },
     "2afcfb1e3923a1fe0200": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "FLO'da 300 TL MaxiPuan!",
@@ -7673,7 +7685,7 @@
     },
     "2be4cb1dac568a3e7e3e": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Diğer Kampanyalar",
@@ -7705,7 +7717,7 @@
     },
     "2d895428fb81134950c6": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Axess Chip-para Kampanyası",
@@ -7809,7 +7821,7 @@
     },
     "2f71384fb9ea69c21110": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Akbanklı Kadınlar Platformu’nda Özel Şofor Ayrıcalığı",
@@ -7817,7 +7829,7 @@
     },
     "2fd2abf1ed2df576863f": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Petlebi.com indirimi Akbank Mobil’de",
@@ -7849,7 +7861,7 @@
     },
     "303e7c10ca0288bc13bb": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Şok Marketlerde İndirim Fırsatı",
@@ -7865,7 +7877,7 @@
     },
     "308c6315cc9a57b60cd7": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Samsonite'ta Peşin Fiyatına 6 taksit!",
@@ -8017,7 +8029,7 @@
     },
     "328154fff125a86b67bc": {
       "first_seen": "2026-10-15T11:15:38+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Enpara.com",
       "title": "Trendyol Plus üyelik ücretiniz bizden :)",
@@ -8089,7 +8101,7 @@
     },
     "333f0b212a1781ddab9e": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Wings Mil-Puan Kampanyası",
@@ -8097,7 +8109,7 @@
     },
     "3356fbc23d27469eea55": {
       "first_seen": "2026-10-01T12:55:16+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Akbank Mobil Şehre Dönüş Çekilişi Kampanyası Son Gün 15 Kasım 2026 Yeni",
@@ -8113,7 +8125,7 @@
     },
     "33d54e920ff25b63b8bb": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "IKEA’da 750 TL MaxiPuan Fırsatı!",
@@ -8121,7 +8133,7 @@
     },
     "33f2c185490395d0bd04": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "Jimmy Key’de peşin fiyatına 4 taksit fırsatı!",
@@ -8129,7 +8141,7 @@
     },
     "3404b5c355e8e2619f8c": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "Forever 21'da Vade Farksız 6 taksit!",
@@ -8193,7 +8205,7 @@
     },
     "34ada23add15ec3229e5": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "​Otopark harcamalarınızın 150 TL’si bizden!",
@@ -8209,7 +8221,7 @@
     },
     "355e25377b991a16ec18": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilden Akbanklı Olanlara Emekliye Özel Fırsat Kampanyası Son Gün 31 Ağustos 2026",
@@ -8241,7 +8253,7 @@
     },
     "35adcc53bf4471248993": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Pocket eSIM Kampanyası",
@@ -8313,7 +8325,7 @@
     },
     "36d8f6d86743e1a9b68c": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Çiftçilerimize Özel Kampanyalar",
@@ -8369,7 +8381,7 @@
     },
     "3767a583e6c31280ba09": {
       "first_seen": "2026-09-24T11:34:11+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Sigorta Yolculuklarda yanınızdayız Son Gün 31 Aralık 2026",
@@ -8401,7 +8413,7 @@
     },
     "37cd41d216644a8458db": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Iz Birakanlar Girisimci Paketi",
@@ -8417,7 +8429,7 @@
     },
     "37ebaec54bd002726e19": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Giyim ve kozmetik alışverişlerinize 1.250 TL MaxiPuan!",
@@ -8473,7 +8485,7 @@
     },
     "3958543e5f30fceac2c3": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Denizbankli Olanlara Nakit Firsati",
@@ -8489,7 +8501,7 @@
     },
     "398972b2c9e8bf7ec128": {
       "first_seen": "2026-09-01T11:31:41+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Akbanklı Kadınlar Akbanklı Kadınlar Platformu’na özel kırtasiye harcama indirimi Son Gün 31 Aralık 2026",
@@ -8561,7 +8573,7 @@
     },
     "3b5e8a46e40acc2fd103": {
       "first_seen": "2026-12-07T18:59:43+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "QNB Kart",
       "title": "QNB Kredi Kartı'nızla Dijital Platform Harcamalarına %20 İndirim Fırsatı!",
@@ -8577,7 +8589,7 @@
     },
     "3b835dc1efd9ec69c996": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Halkbank",
       "title": "Detaylı Bilgi",
@@ -8593,7 +8605,7 @@
     },
     "3bb59884e1ebbe1744a3": {
       "first_seen": "2026-11-19T15:42:19+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı Mobilin Akbanklısı’nda Gümüş ve Bronz Seviye Petlebi Kampanyası Son Gün 31 Aralık 2026",
@@ -8617,7 +8629,7 @@
     },
     "3c6c7c451b4beb4f7854": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı ile Bambu Çiçek’te İndirim Kampanyası",
@@ -8641,7 +8653,7 @@
     },
     "3cb2d77dab4158b50803": {
       "first_seen": "2026-10-16T11:10:00+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Sigorta Sağlığınızı güvence altına almak için Akbank yanınızda Son Gün 30 Kasım 2026",
@@ -8665,7 +8677,7 @@
     },
     "3cf70496a290067a04cd": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Halkbank",
       "title": "Detaylı Bilgi",
@@ -8705,7 +8717,7 @@
     },
     "3d7eb4a4ca6755c58ce7": {
       "first_seen": "2026-12-12T21:57:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Yapı Kredi",
       "title": "Bankamıza yeni getireceğiniz mevduatınıza özel faiz oranlarımız sizleri bekliyor.",
@@ -8713,7 +8725,7 @@
     },
     "3d8828f46b27e4ebcf5f": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Petrol Ofisi Bayilerinden Akaryakit Alimlariniza 5 Aya Varan Vade Avantaji",
@@ -8785,7 +8797,7 @@
     },
     "3f99e8abdb70abb5040b": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Ofis Yem Alimlarinda 4 Aya Varan Vade",
@@ -8889,7 +8901,7 @@
     },
     "415a05fc18d0d0806c5d": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "“Öğrenci” paketi üyelik ücretiniz + 500 TL bizden!",
@@ -8897,7 +8909,7 @@
     },
     "416050b45d4f44e1a071": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "Gap’de Vade Farksız 6 taksit!",
@@ -8961,7 +8973,7 @@
     },
     "429e4ae2724841ef1030": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Hediye Fon Kampanyası",
@@ -8985,7 +8997,7 @@
     },
     "43a2b0bf415b84463657": {
       "first_seen": "2026-12-02T01:53:54+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "QNB Kart",
       "title": "Yılbaşı kampanyalarımız ile 10.000 TL’ye varan ParaPuan kazanın!",
@@ -8993,7 +9005,7 @@
     },
     "43add8db8bb68fde355b": {
       "first_seen": "2026-12-04T14:40:29+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Üniversiteli Akbanklı Üniversiteli Akbanklılara özel Yemeksepeti Pro 3 ay 1 TL Son Gün 31 Ocak 2027 Yeni",
@@ -9001,7 +9013,7 @@
     },
     "43e14b248eee5277b3e1": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı ile Yemeksepeti’nde Avantajlısınız",
@@ -9041,7 +9053,7 @@
     },
     "44a29cff80c30fd99cf3": {
       "first_seen": "2026-11-25T17:05:52+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Yeni Musterilerimize 322Den Baslayan Faizlerle Kredi Firsati",
@@ -9177,7 +9189,7 @@
     },
     "46473bb41a0874d058ef": {
       "first_seen": "2026-12-02T01:53:54+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "QNB Kart",
       "title": "Seçili Yapay Zekâ Platformlarında 300 TL’ye Varan ParaPuan!",
@@ -9201,7 +9213,7 @@
     },
     "46f709844019d1dcaab7": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Sandro'da Vade Farksız 6 taksit fırsatı!",
@@ -9241,7 +9253,7 @@
     },
     "4761ae99b77e65f10684": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Sportive’de Vade Farksız 6 taksit!",
@@ -9279,6 +9291,14 @@
       "title": "Mac Cosmetics Magazalarinda Maxipuan Kampanyasi",
       "url": "https://www.maximum.com.tr/kampanyalar/mac-cosmetics-magazalarinda-maxipuan-kampanyasi"
     },
+    "48bc0d558b778beaff58": {
+      "first_seen": "2026-12-15T01:17:48+00:00",
+      "last_seen": "2026-12-15T01:20:57+00:00",
+      "notified": true,
+      "source": "Yapı Kredi",
+      "title": "Yapı Kredi Mobil üzerinden ilk kez Yapı Kredi müşterisi olan kullanıcılar, KAFT tasarım ürünlerinde gerçekleştirecekleri alışverişlerde kullanabilecekleri 1.500 TL değerinde özel indirim fırsatından yararlanabilecek!",
+      "url": "https://www.yapikredi.com.tr/kampanyalar/bireysel/kaftta-gecerli-1-500-tl-indirim-firsati"
+    },
     "48e76962cd76d2dfe333": {
       "first_seen": "2026-09-01T11:31:41+00:00",
       "last_seen": "2026-09-04T11:03:23+00:00",
@@ -9297,7 +9317,7 @@
     },
     "48ecfd96736b7a112db4": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Hepsipay İhtiyaç Kredisi Kampanyası",
@@ -9313,7 +9333,7 @@
     },
     "49029c983556905eb10c": {
       "first_seen": "2026-12-12T21:57:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Yapı Kredi",
       "title": "Yapı Kredi Mobil’den SANSLIKASIM kodu ile Yapı Kredili olun, Yapı Kredi kredi kartına başvurun, Kasım indirimlerine ek, ilk online alışverişinizde 2.000 TL nakit iade kazanın.",
@@ -9345,7 +9365,7 @@
     },
     "4960ed9d8947e2889721": {
       "first_seen": "2026-11-02T15:25:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Garanti BBVA",
       "title": "Musteri Ol Cekilis Kampanyasi",
@@ -9353,7 +9373,7 @@
     },
     "496fd5a585fba67da2aa": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Garanti BBVA",
       "title": "Emeklilik Kampanyasi",
@@ -9433,7 +9453,7 @@
     },
     "4aa049fab93c6da39b23": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı Nine West",
@@ -9489,7 +9509,7 @@
     },
     "4b7f84a6da169723b543": {
       "first_seen": "2026-12-12T21:57:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Yapı Kredi",
       "title": "Gürgençler ve Yenilio mağazalarında yapacağınız alışverişinizi World Pay Alışveriş Kredisi ile tamamlayın, 12 ay vadeye kadar %0 faizden başlayan fırsatlardan yararlanın. Üstelik alışveriş kredisi için dosya masrafı yok!",
@@ -9529,7 +9549,7 @@
     },
     "4c061903061697557df5": {
       "first_seen": "2026-11-02T15:25:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "Seyahat Harcamalarınıza 1.500 TL İndirim!",
@@ -9625,7 +9645,7 @@
     },
     "4d910a6679e004f88a5e": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Hangikredi Kampanyası",
@@ -9633,7 +9653,7 @@
     },
     "4da9675c5e5f72d9ef61": {
       "first_seen": "2026-12-08T18:13:14+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Getir Finans",
       "title": "ocak ayı boyunca günlük hesapta ek %2 faizle kazan! son gün: 30 Aralık 2026",
@@ -9649,7 +9669,7 @@
     },
     "4dec6d93498e18921e7b": {
       "first_seen": "2026-12-10T22:20:18+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "VakıfBank (Vakıfkart)",
       "title": "TROY ile Getir'den alışverişinde 500 TL'ye varan indirim!",
@@ -9673,7 +9693,7 @@
     },
     "4e46be3532a6c81a6655": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "1 Yil Boyunca Ucretsiz Efthavale Ayricaligi",
@@ -9697,7 +9717,7 @@
     },
     "4e790b01a731751fc4f6": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Akbank Mobil QR İşlemleri Çekilişi Kampanyası Son Gün 28 Eylül 2026",
@@ -9705,7 +9725,7 @@
     },
     "4e794c67ef2f946f9b73": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "Bağlantı",
@@ -9713,7 +9733,7 @@
     },
     "4e87d4fb254a56056997": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Massimo Dutti Mağazalarında Vade Farksız 6 taksit!",
@@ -9801,7 +9821,7 @@
     },
     "4ffe0bb76016c19704ce": {
       "first_seen": "2026-11-13T14:26:51+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Akbank Mobil PortakalBahcem indirimi Akbank Mobil’de Son Gün 31 Ocak 2027",
@@ -9841,7 +9861,7 @@
     },
     "50f13eb3fe845d8c1884": {
       "first_seen": "2026-09-01T11:31:41+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Nakit Yönetimi Arabam.com ile DBS Ayrıcalığı Son Gün 31 Aralık 2026",
@@ -9865,7 +9885,7 @@
     },
     "51306564c83961f59aef": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Beyaz eşya alışverişinize 2.100 TL’ye varan MaxiPuan!",
@@ -9881,7 +9901,7 @@
     },
     "517cce770ca0e38e2ee7": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "Flo’da peşin fiyatına 6 taksit!",
@@ -9937,7 +9957,7 @@
     },
     "5264b4d3f1d91eff84cf": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı Ücretsiz Havale Avantajı",
@@ -10001,7 +10021,7 @@
     },
     "5399f4b25b618f23cf7c": {
       "first_seen": "2026-12-08T18:13:14+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "QNB Kart",
       "title": "QNB Dijital Ödeme Çözümleriyle 750 TL İndirim Fırsatı!",
@@ -10009,7 +10029,7 @@
     },
     "53c15626e2755262c98a": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Akbanklı Kadınlar Platformuna Özel Davet Et Kazan",
@@ -10025,7 +10045,7 @@
     },
     "53cf3c8802f4030aeb83": {
       "first_seen": "2026-10-28T12:34:18+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Vitaminlercomda 15 Indirim",
@@ -10057,7 +10077,7 @@
     },
     "54dbcc4f6075dfa6695e": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Hop Ile Suruslerinizde Indirim Firsati",
@@ -10105,7 +10125,7 @@
     },
     "55a7b9bf463e64d0da4e": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Desa'da 1.500 TL MaxiPuan!",
@@ -10137,7 +10157,7 @@
     },
     "55ff4e0a4340f67a0d82": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Tumi'de 3.000 TL MaxiPuan!",
@@ -10153,7 +10173,7 @@
     },
     "563ac8621fc4deca15a4": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı In Street",
@@ -10257,7 +10277,7 @@
     },
     "586077acd44cce8768df": {
       "first_seen": "2026-10-01T12:55:16+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Getir Finans",
       "title": "“ssplus” koduyla getirfinanslı ol, S SPORT PLUS’ı ilk ay ücretsiz izle! son gün: 31 Aralık 2026",
@@ -10265,7 +10285,7 @@
     },
     "58bedba71711dd435e81": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "Kahve keyfinizin 150 TL’si bizden!",
@@ -10337,7 +10357,7 @@
     },
     "59a0bfdeed3dc49a5c20": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "adL'de 750 TL MaxiPuan!",
@@ -10353,7 +10373,7 @@
     },
     "59dedef6a215feb1efa4": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Gediz Elektrik Faturalariniza 4 Aya Varan Vade",
@@ -10377,7 +10397,7 @@
     },
     "5a3704eb3ad0bba19135": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Kredi KOBİ'lere Özel Faizsiz Kredi Son Gün 31 Ağustos 2026",
@@ -10497,7 +10517,7 @@
     },
     "5c02e1d92274220723fb": {
       "first_seen": "2026-10-24T10:44:38+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "Sağlık Harcamalarınıza 3 Taksit!",
@@ -10513,7 +10533,7 @@
     },
     "5c364e259b87d14ca0e0": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "Dizi, film, müzik keyfinizin 150 TL’si bizden!",
@@ -10521,7 +10541,7 @@
     },
     "5c4b1f3ba93920e4da98": {
       "first_seen": "2026-12-02T01:53:54+00:00",
-      "last_seen": "2026-12-09T20:27:23+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "VakıfBank (Vakıfkart)",
       "title": "TROY ile eğitim kurumu peşin harcamalarınıza faizsiz 6 taksit fırsatı!",
@@ -10529,7 +10549,7 @@
     },
     "5c4e9f1a215b2006aea8": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Lumberjack'te 350 TL MaxiPuan!",
@@ -10537,7 +10557,7 @@
     },
     "5c5958496de2fbbb43b3": {
       "first_seen": "2026-10-03T11:30:58+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Üniversiteli Akbanklı Kampüs Kart’a A101 Mağazalarında 500 TL İndirim Son Gün 31 Ekim 2026",
@@ -10545,7 +10565,7 @@
     },
     "5c8ec3f0fe2dd75ee247": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Kahhvecomda Indirim Firsati",
@@ -10585,7 +10605,7 @@
     },
     "5d65f0a52fb298d7dbee": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Hisse Senedi Kampanyası",
@@ -10601,7 +10621,7 @@
     },
     "5dc82037bddc32273f68": {
       "first_seen": "2026-10-09T13:00:31+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Akbanklı Kadınlar Akbanklı Kadınlar’a Özel Kiralık Kasalarda %50 İndirim Son Gün 31 Aralık 2026",
@@ -10617,7 +10637,7 @@
     },
     "5e15afe28ab1a54224a5": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Ofixten Aninda Indirim",
@@ -10633,7 +10653,7 @@
     },
     "5e297de19a212535c46e": {
       "first_seen": "2026-12-10T22:20:18+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "QNB Kart",
       "title": "Amazon'da peşin fiyatına 9 aya varan taksit!",
@@ -10657,7 +10677,7 @@
     },
     "5e9a92780c130f5b2114": {
       "first_seen": "2026-09-11T11:06:03+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı İspark Kampanyası",
@@ -10681,7 +10701,7 @@
     },
     "5f3f40a1c5ebb834d024": {
       "first_seen": "2026-11-12T15:02:53+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Axess Axess Çekiliş Kampanyası Son Gün 17 Ocak 2027 Yeni",
@@ -10721,7 +10741,7 @@
     },
     "60446d232ad83c8dc66e": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "0 Dan Baslayan Faiz Oranlari Ile 60 Aya Varan Vade Firsati",
@@ -10753,7 +10773,7 @@
     },
     "6094a2cdc5e922f3459d": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Giyim ve kozmetik alışverişlerinize 1.000 TL MaxiPuan!",
@@ -10777,7 +10797,7 @@
     },
     "60c8b8db80dcfd57bab3": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Lova Yatak'ta peşin fiyatına 9 taksit fırsatı!",
@@ -10825,7 +10845,7 @@
     },
     "6176bf49c3cbfe0c03d1": {
       "first_seen": "2026-10-24T10:44:38+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "Biten Kampanyalar",
@@ -10833,7 +10853,7 @@
     },
     "619ba87d5b3b1e49b47e": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı İhtiyaç Kredisinde Faiz İndirimi",
@@ -10841,7 +10861,7 @@
     },
     "61a91c4d6183abc2b84c": {
       "first_seen": "2026-11-01T13:03:33+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Davet Et Kazan Yakınlarınızı Akbanklı olmaya ve Axess’e davet edin Son Gün 30 Kasım 2026 Yeni",
@@ -10865,7 +10885,7 @@
     },
     "61d98becbce03bd9e500": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Akplas Ekipman Alimlarinda 5 Ay Vade",
@@ -10953,7 +10973,7 @@
     },
     "64216345f35e7715a7aa": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "Uber yolculuklarınızın 200 TL’si bizden!",
@@ -10977,7 +10997,7 @@
     },
     "645b9ca2d3947b1fd480": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı ile Ücretsiz YouTube Üyeliği",
@@ -10993,7 +11013,7 @@
     },
     "64905126e239a5868e2e": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Akbanklı Kadınlar Platformu’na Özel Ödüllü Esnek Birikim Talimatına Chip-para",
@@ -11001,7 +11021,7 @@
     },
     "64a162b861949248cdc0": {
       "first_seen": "2026-09-11T11:06:03+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Enpara.com",
       "title": "Encard Genç ile yapılan harcamalarda 500 TL’ye kadar iade bizden!",
@@ -11089,7 +11109,7 @@
     },
     "6633aaf296074299c5e0": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "English Homeda 15 Indirim Firsati",
@@ -11121,7 +11141,7 @@
     },
     "66915b605e8f5bb71b6d": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Akbanklı Kadınlar Platformu’na Özel Kazanan Akbanklı",
@@ -11129,7 +11149,7 @@
     },
     "66bc7bf81a544e1bc5ba": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Ucuzabilet.com’da Peşin Fiyatına 3 aya varan taksit fırsatı!",
@@ -11145,7 +11165,7 @@
     },
     "66dd909a250b465707e2": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Ihtiyaclari Erteletmeyen Kredi Mobildenizde",
@@ -11185,7 +11205,7 @@
     },
     "679d5d5567717360a026": {
       "first_seen": "2026-11-09T15:50:52+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Sirada Yeni Yilda Kazanmak Var",
@@ -11193,7 +11213,7 @@
     },
     "68062d18d3040d775de2": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Lefties mağazalarında vade farksız 6 taksit fırsatı!",
@@ -11241,7 +11261,7 @@
     },
     "6978f63d6329c6a10a59": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Axess Öğrenci Kartı Kampanyası",
@@ -11273,7 +11293,7 @@
     },
     "6a898347e2881149ece1": {
       "first_seen": "2026-10-05T14:20:04+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Ticari Tasit Kredisi Ureticilerin Yaninda",
@@ -11297,7 +11317,7 @@
     },
     "6b6a66a88d8a5f82a4c6": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Sephora'da 400 TL MaxiPuan!",
@@ -11321,7 +11341,7 @@
     },
     "6c0c8d8b6bad020260bb": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Hizli Cicekte Indirim Firsati",
@@ -11337,7 +11357,7 @@
     },
     "6c4a3a8190bc91250ecb": {
       "first_seen": "2026-11-09T15:50:52+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Enpara.com",
       "title": "Çocuğunuz Encard Genç kullansın, siz avantajlı kredi ve mevduat faiz oranlarından yararlanın!",
@@ -11345,7 +11365,7 @@
     },
     "6c536c34d32f2547fc90": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "QNB dışı ATM’lerden 1 adet para çekme işleminizin ücreti bizden!",
@@ -11385,7 +11405,7 @@
     },
     "6cdb11e6afd4d1e1698d": {
       "first_seen": "2026-11-02T15:25:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Garanti BBVA",
       "title": "Cekilis Kampanyasi",
@@ -11497,7 +11517,7 @@
     },
     "6eba74cd19b8a6b483cc": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "Uçak biletinizin 250 TL’si bizden!",
@@ -11521,7 +11541,7 @@
     },
     "6f2d0e510e1d04d5ce70": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Kazanan Akbanklı",
@@ -11585,7 +11605,7 @@
     },
     "7038052f71038723f579": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "The Cosmetics Company Store’da 350 TL MaxiPuan!",
@@ -11601,7 +11621,7 @@
     },
     "70756840161bd459f54b": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Gap'te 600 TL MaxiPuan Fırsatı!",
@@ -11689,7 +11709,7 @@
     },
     "7297ea52831ecfd33f42": {
       "first_seen": "2026-09-28T13:31:40+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Üniversiteli Akbanklı Genç Akbanklılara Taksitli Artı Para Kampanyası Son Gün 31 Ekim 2026",
@@ -11745,7 +11765,7 @@
     },
     "73cb8046f548fd60fbe2": {
       "first_seen": "2026-11-01T13:03:33+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Davet Et Kazan Akbanklı yakınlarını otomatik fatura talimatına davet et Son Gün 30 Kasım 2026 Yeni",
@@ -11753,7 +11773,7 @@
     },
     "745c56fe6756a6c3fc5c": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "DHL eCommerce Kampanyası",
@@ -11769,7 +11789,7 @@
     },
     "74cc917755aa03f345ec": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Yeni Ciftcilerimize 25000 Tl Faizsiz Nakit Denizde",
@@ -11793,7 +11813,7 @@
     },
     "7515bcb46902b67d0dcb": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "LEGO'da 1.500 TL’ye Varan MaxiPuan Fırsatı!",
@@ -11801,7 +11821,7 @@
     },
     "751a62c93f5fc51f56cd": {
       "first_seen": "2026-12-11T23:11:21+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Abalioglu Yem Alimlarinda 6 Aya Varan Vade",
@@ -11817,7 +11837,7 @@
     },
     "75a47817c4f545973724": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "A101 Ekstra’da 700 TL’ye Varan MaxiPuan!",
@@ -11841,7 +11861,7 @@
     },
     "75fc832b873c94ffcd9d": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "QNB",
       "title": "Otomatik Fatura Ödeme Talimatı ParaPuan Kampanyası",
@@ -11881,7 +11901,7 @@
     },
     "76c65dc3e41544a02ce2": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "Tavsiyeler sizden, 1.000 TL ödül bizden :)",
@@ -11905,7 +11925,7 @@
     },
     "772c0b8d6c34adcb089f": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Vadeli Mevduat Tanışma Kampanyası",
@@ -11961,7 +11981,7 @@
     },
     "78261ec1a651566428f2": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Akbanklı Kadınlar Platformu’na Özel Kendine Özel Zaman Paketi",
@@ -11993,7 +12013,7 @@
     },
     "786b824bfd3058fa83df": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "QNB Kart",
       "title": "Biten Kampanyalar",
@@ -12025,7 +12045,7 @@
     },
     "790b218b889a100bff3e": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "Bershka mağazalarında vade farksız 6 taksit!",
@@ -12049,7 +12069,7 @@
     },
     "7988234a966a21c76950": {
       "first_seen": "2026-12-03T06:50:16+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "VakıfBank (Vakıfkart)",
       "title": "Gıda, giyim ve kozmetik alışverişlerinize 1.500 TL Worldpuan!",
@@ -12137,7 +12157,7 @@
     },
     "7a28fb77848aecc56892": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı Bronz Seviye Sigorta Avantajı",
@@ -12217,7 +12237,7 @@
     },
     "7bfd70249a78afd17c1f": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Halkbank",
       "title": "Detaylı Bilgi",
@@ -12257,7 +12277,7 @@
     },
     "7c397039e087eda48788": {
       "first_seen": "2026-09-01T11:31:41+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Hastalıkta sağlıkta Akbank yanınızda. Son Gün 31 Ekim 2026 Yeni",
@@ -12273,7 +12293,7 @@
     },
     "7c4eb8b1eb71752044c6": {
       "first_seen": "2026-11-12T15:02:53+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Juzdan iPhone Duo Çekilişi Son Gün 17 Ocak 2027",
@@ -12281,7 +12301,7 @@
     },
     "7c69112acc65ab6345da": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Akbanklı Kadınlar Platformu’na Özel Beije Askıda Ped Kampanyası",
@@ -12297,7 +12317,7 @@
     },
     "7cab5eb05c2a449bbc99": {
       "first_seen": "2026-11-01T13:03:33+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Pro Yem Bayilerinde Yem Alimlarinda 6 Aya Varan Vade",
@@ -12313,7 +12333,7 @@
     },
     "7ce138a50bbfd6e25ede": {
       "first_seen": "2026-11-09T15:50:52+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Akbank Mobil'de Çekiliş Kampanyası",
@@ -12321,7 +12341,7 @@
     },
     "7d0834de6eef2fcc65b8": {
       "first_seen": "2026-08-23T06:55:08+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Business Plus Havalimanı Ayrıcalıkları Son Gün 31 Aralık 2026 Yeni",
@@ -12353,7 +12373,7 @@
     },
     "7d67a57797ac51662c62": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Pull&Bear Mağazalarında Vade Farksız 6 taksit fırsatı!",
@@ -12361,7 +12381,7 @@
     },
     "7d8484c1af1047a87fac": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Kazandıran Harçlık Hesap",
@@ -12393,7 +12413,7 @@
     },
     "7d9f285f7da4e1afce1b": {
       "first_seen": "2026-12-02T01:53:54+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "QNB",
       "title": "Yılbaşı süslemeli mağazada yürüyen çiftten kadının elinde QNB kredi kartı tuttuğu an. Altta: \"Bu içerik yapay zeka teknolojileri kullanılarak üretilmiştir.\"",
@@ -12449,7 +12469,7 @@
     },
     "7e64923c64c98d358c6a": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Bilet.com İndirim Kampanyası",
@@ -12489,7 +12509,7 @@
     },
     "7f2f8c2489417f44ced0": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Yeni Müşterilere Faizsiz 100.000 TL’ye Varan Nakit!",
@@ -12497,7 +12517,7 @@
     },
     "7f9ec39641e5ce469d1e": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Yatsan'da 6 taksit fırsatı!",
@@ -12633,7 +12653,7 @@
     },
     "816bdf55fcd9b7dfd9a3": {
       "first_seen": "2026-11-09T15:50:52+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "QNB Kart",
       "title": "Trendyol'da peşin fiyatına 6 taksit!",
@@ -12769,7 +12789,7 @@
     },
     "8452c198aa210f67ad5c": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "Enpara Şirketim’i tavsiye edin, 50.000 TL’ye kadar ödül kazanın!",
@@ -12849,7 +12869,7 @@
     },
     "86d6f9e1b5258c503b8f": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "İşletme Kart Kampanyaları",
@@ -12929,7 +12949,7 @@
     },
     "87e58583ccd5c17c3989": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı ile Çiçeksepeti’nde İndirim",
@@ -12961,7 +12981,7 @@
     },
     "883d159e39afde3b554f": {
       "first_seen": "2026-12-12T21:57:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Yapı Kredi",
       "title": "Yapı Kredi Mobil’i indirip PLAY2026 kodu ile Yapı Kredi müşterisi ol, bu fırsatı kaçırma!",
@@ -12969,7 +12989,7 @@
     },
     "884371332af875557116": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Mobilya alışverişinize 2.000 TL’ye varan MaxiPuan Fırsatı!",
@@ -12985,7 +13005,7 @@
     },
     "88cc15058f39277a811e": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Akbanklı Kadınlar Platformu’na Özel Online Eğitim Platform İndirimi",
@@ -13081,7 +13101,7 @@
     },
     "8acde02e91414acfc90f": {
       "first_seen": "2026-12-03T06:50:16+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "Sigorta ve BES ödemelerinize 3 Taksit!",
@@ -13097,7 +13117,7 @@
     },
     "8af795e6fe9508c4581c": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Akbanklı Kadın Platformuna Özel BES’te İade Fırsatı",
@@ -13145,7 +13165,7 @@
     },
     "8c37ff74a2760b74e561": {
       "first_seen": "2026-12-10T22:20:18+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "VakıfBank (Vakıfkart)",
       "title": "viravira.co'da %10 indirim ayrıcalığı!",
@@ -13185,7 +13205,7 @@
     },
     "8ccb7da64d5c5fa9f338": {
       "first_seen": "2026-12-12T21:57:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Yapı Kredi",
       "title": "Mobilden müşterimiz olun, firmanız için EFT/havale, çek karnesi ve çek tahsilat işlem ücretlerinden 1 yıl boyunca muaf olun.",
@@ -13257,7 +13277,7 @@
     },
     "8e5b61b9f216e576eb5c": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "Doğtaş'ta peşin fiyatına 9 taksit fırsatı!",
@@ -13345,7 +13365,7 @@
     },
     "901163af88a53fb80fd8": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Bilet.com Kampanyası",
@@ -13353,7 +13373,7 @@
     },
     "9027ef9fbf49f790180a": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "Eleventy'de vade farksız 6 taksit fırsatı!",
@@ -13369,7 +13389,7 @@
     },
     "90a92950b6e6532fb898": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Akbanklı Kadınlar Platformu’na Özel Nahıl’da İndirim",
@@ -13385,7 +13405,7 @@
     },
     "90e4a7c4f47f289494fb": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Goodyear’da 1.000 TL MaxiPuan!",
@@ -13425,7 +13445,7 @@
     },
     "91d64c99d714b60973d7": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Halkbank",
       "title": "Detaylı Bilgi",
@@ -13465,7 +13485,7 @@
     },
     "9285f42f99cfad62631a": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "Canva üyelik ücretinizin 150 TL’si bizden!",
@@ -13481,7 +13501,7 @@
     },
     "92bc21f9b06a89c9cbaa": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "25.000 TL Taksitli Avans",
@@ -13489,7 +13509,7 @@
     },
     "93125f0d09ed93e49fed": {
       "first_seen": "2026-08-23T06:55:08+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Business Plus Bankacılık Ayrıcalıkları Son Gün 31 Aralık 2026 Yeni",
@@ -13497,7 +13517,7 @@
     },
     "931ccf13c2c4411325b2": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Bobbi Brown’da 500 TL MaxiPuan!",
@@ -13513,7 +13533,7 @@
     },
     "93309bb9d9603ef94520": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "Vadeli TL mevduatlarınıza “İyi ki bizimlesiniz” faizi!",
@@ -13633,7 +13653,7 @@
     },
     "9589e003569c707fcebf": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı Bronz Tefal Kampanyası",
@@ -13649,7 +13669,7 @@
     },
     "968ace55db5b964013f1": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı Pocket eSIM Kampanyası",
@@ -13673,7 +13693,7 @@
     },
     "96fcb5f4eb1270981006": {
       "first_seen": "2026-11-02T15:25:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "World (Yapı Kredi Kart)",
       "title": "Silver Logolu Mastercardiniz Ile Yurt Disindaki Otel Harcamalarinizda 10 Indirim Ayricaligi",
@@ -13721,7 +13741,7 @@
     },
     "97869b0f023724512d79": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Garanti BBVA",
       "title": "Musteri Ol Jolly Kampanyasi",
@@ -13729,7 +13749,7 @@
     },
     "978eb1ade2345bdd43af": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı ile Migros’ta indirim",
@@ -13793,7 +13813,7 @@
     },
     "9869406a35671b33b3b9": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Garanti BBVA",
       "title": "Evim Garantide Kampanyasi",
@@ -13841,7 +13861,7 @@
     },
     "996f4a6fe2eb38f5199e": {
       "first_seen": "2026-09-29T12:34:57+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Kidpixide 40 Indirim Firsati",
@@ -13857,7 +13877,7 @@
     },
     "99acbf6a81dadc6839bf": {
       "first_seen": "2026-11-01T13:03:33+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Davet Et Kazan Yakınlarınızı Akbanklı olmaya ve otomatik fatura talimatına davet edin Son Gün 30 Kasım 2026 Yeni",
@@ -13865,7 +13885,7 @@
     },
     "99d3d878c6730bcda9a8": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "2.000 TL ve üzeri market alışverişlerine 1.500 TL’ye Varan MaxiPuan!",
@@ -13937,7 +13957,7 @@
     },
     "9b08bc0c1e68322bc9bc": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Üniversiteli Akbanklı Üniversiteli Akbanklılara Özel Ücretsiz Eğitim Platformu Son Gün 31 Aralık 2026",
@@ -13977,7 +13997,7 @@
     },
     "9b929bba7beb70f45f4e": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Üniversiteli Akbanklılara özel sanal ISIC kart ilk yıl ücretsiz.",
@@ -14025,7 +14045,7 @@
     },
     "9bfc56c08ff7fc4fcf67": {
       "first_seen": "2026-12-03T06:50:16+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "VakıfBank (Vakıfkart)",
       "title": "LC Waikiki'den 5.000 TL ve üzeri alışverişinize 1.000 TL Worldpuan!",
@@ -14046,6 +14066,14 @@
       "source": "VakıfBank (Vakıfkart)",
       "title": "MNG Turizm’den alışverişinize 8.500 TL Worldpuan!",
       "url": "https://www.vakifkart.com.tr/kampanyalar/mng-turizmden-alisverisinize-8500-tl-worldpuan-40775"
+    },
+    "9cbb2d37147194297389": {
+      "first_seen": "2026-12-15T01:17:48+00:00",
+      "last_seen": "2026-12-15T01:20:57+00:00",
+      "notified": true,
+      "source": "Getir Finans",
+      "title": "kahve harcamalarına %20 nakit iade! son gün: 31 Aralık 2026",
+      "url": "https://www.getirfinans.com/kampanyalar/kahve-nakit-iade"
     },
     "9cc92842c37ae02736a3": {
       "first_seen": "2026-08-20T06:59:31+00:00",
@@ -14073,7 +14101,7 @@
     },
     "9ce18ec3eec989fbfc6e": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "IKEA Aile ile peşin fiyatına 9 taksit fırsatı!",
@@ -14121,7 +14149,7 @@
     },
     "9daaefd44829317e7b6a": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "IN Street'te Peşin Fiyatına 6 taksit fırsatı!",
@@ -14185,7 +14213,7 @@
     },
     "9ee02b91766dbf6b71ca": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Meditopia Premium Üyelik Kampanyası",
@@ -14201,7 +14229,7 @@
     },
     "9f260e11a60c1f42e851": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Taksitli e-ticaret alışverişlerinde 2.500 TL’ye Varan MaxiPuan!",
@@ -14241,7 +14269,7 @@
     },
     "9fe2851e1359566bae1c": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "Kelebek’te peşin fiyatına 9 taksit fırsatı!",
@@ -14337,7 +14365,7 @@
     },
     "a18b513ba1529c601222": {
       "first_seen": "2026-12-08T18:13:14+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Akbank Mobil NUSPA indirimi Akbank Mobil’de Son Gün 31 Aralık 2026",
@@ -14361,7 +14389,7 @@
     },
     "a1a45fef7b49d639d0b0": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "MobilDeniz Fırsatları",
@@ -14385,7 +14413,7 @@
     },
     "a1e97d1b13321d162690": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Sevimli Dostlarimiz Icin Sepette Bir Surprizimiz Var",
@@ -14401,7 +14429,7 @@
     },
     "a242dcc282e3b320fca2": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı TOD 1 Aylık Süper Lig Paketi",
@@ -14409,11 +14437,19 @@
     },
     "a248cb0797923eef69d6": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Love My Body'de 750 TL MaxiPuan!",
       "url": "https://www.denizkartim.com/kampanyalar/love-my-bodyde-750-tl-maxipuan"
+    },
+    "a24d498b9dcd7095d335": {
+      "first_seen": "2026-12-15T01:17:48+00:00",
+      "last_seen": "2026-12-15T01:20:57+00:00",
+      "notified": true,
+      "source": "Getir Finans",
+      "title": "aylık %2,89'dan başlayan avantajlı faizlerle ₺650.000'ye varan kredi fırsatı! son gün: 18 Aralık 2026",
+      "url": "https://www.getirfinans.com/kampanyalar/kredide-yil-sonu-firsati"
     },
     "a2758380c450dcf58ad1": {
       "first_seen": "2026-09-01T11:31:41+00:00",
@@ -14433,7 +14469,7 @@
     },
     "a33da139881b699452b2": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "Yurt dışı çıkış harcınızın 250 TL’si bizden!",
@@ -14497,7 +14533,7 @@
     },
     "a48ad3cb6bf69f20056c": {
       "first_seen": "2026-10-01T12:55:16+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Getir Finans",
       "title": "Under Armour’da peşin fiyatına 6 taksit son gün: 31 Aralık 2026",
@@ -14505,7 +14541,7 @@
     },
     "a4c0f5518b30ac17fb71": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Kazandıran Harçlık Hesap Kampanyası",
@@ -14513,7 +14549,7 @@
     },
     "a4d32ba45bd3b057f828": {
       "first_seen": "2026-11-19T15:42:19+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı Mobilin Akbanklısı’nda Altın Seviye Petlebi Kampanyası Son Gün 31 Aralık 2026",
@@ -14553,7 +14589,7 @@
     },
     "a59daa314a70325dca44": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "IN Street’te 400 TL MaxiPuan!",
@@ -14625,7 +14661,7 @@
     },
     "a6c84b336b854f922e7e": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "ETS’de yurt içi uçak biletlerinde 6 aya varan taksit!",
@@ -14641,7 +14677,7 @@
     },
     "a6fcbeea968ae5f01a6e": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı Gümüş Tefal Kampanyası",
@@ -14665,7 +14701,7 @@
     },
     "a72b8950c7fa2b8bbe2f": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Opet Bayilerinden Akaryakit Alimlariniza 5 Aya Varan Vade Avantaji",
@@ -14705,7 +14741,7 @@
     },
     "a7ac7e68d90019ced88e": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "Desa'da Peşin Fiyatına 6 taksit!",
@@ -14721,7 +14757,7 @@
     },
     "a800c1675ee768417f8b": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Akbanklı Kadınlar Art Studio Serisi",
@@ -14769,7 +14805,7 @@
     },
     "a8a30ebedcf81cb828f6": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "Chatgpt Gemini Kampanyasi",
@@ -14793,7 +14829,7 @@
     },
     "a92ede47d173be849789": {
       "first_seen": "2026-11-09T15:50:52+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Garanti BBVA",
       "title": "Musteri Ol Migros Petimo Kampanyasi",
@@ -14825,7 +14861,7 @@
     },
     "a975002d41e02cadaacd": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Akbank Mobil Tchibo Kampanyası Son Gün 31 Aralık 2026",
@@ -14841,7 +14877,7 @@
     },
     "a9a48a24c16d0dad7480": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "ZORLU PSM ile Şanslı Salı fırsatı",
@@ -14873,7 +14909,7 @@
     },
     "aa2c1789169f474c0e2f": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı TOD Haftalık Taraftar Paketi",
@@ -14905,7 +14941,7 @@
     },
     "aa8345d2c2793fe043d7": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Uretici Kartla Otomatik Odemelerde Ek Limit Avantaji",
@@ -14945,7 +14981,7 @@
     },
     "aaebae0b3800ac5d6f81": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Karaca'da peşin fiyatına 3 taksit fırsatı!",
@@ -14953,7 +14989,7 @@
     },
     "aaf2fc9d10cb72684bcd": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Heryerbitkide Indirim Firsati",
@@ -14969,7 +15005,7 @@
     },
     "ab6de2a1bc4f9a2520cf": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Mavi’de Peşin Fiyatına 6 taksit fırsatı!",
@@ -15001,7 +15037,7 @@
     },
     "ab95a942aa346125be53": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "Takımınızın formasını alırken 1.000 TL bizden!",
@@ -15113,7 +15149,7 @@
     },
     "ad890aae3f79e2b9f77a": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Shark Ninja’da 1.000 TL MaxiPuan!",
@@ -15121,7 +15157,7 @@
     },
     "ad9157f161b18a353ca4": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "lululemon'da 1.000 TL MaxiPuan Fırsatı!",
@@ -15137,7 +15173,7 @@
     },
     "ade87979549b837cac13": {
       "first_seen": "2026-12-10T22:20:18+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Vestel Magazalarinda Denizbank Alisveris Kredisi Firsati",
@@ -15233,7 +15269,7 @@
     },
     "b0a81df8b944cddc3ea0": {
       "first_seen": "2026-10-16T11:10:00+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Mobilden Akbanklı Olanlara Zorlu PSM Kampanyası Son Gün 01 Şubat 2027",
@@ -15257,7 +15293,7 @@
     },
     "b108dbe515d660feb2f7": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Akbanklı Kadınlar Platformu’na Özel Artı Para",
@@ -15281,7 +15317,7 @@
     },
     "b15d0522fd882240af87": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Odemenizi Takside Baglayalim",
@@ -15337,7 +15373,7 @@
     },
     "b2009ccf26e3499cc2ff": {
       "first_seen": "2026-10-08T13:14:18+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Akbank Mobil Fasyaapp Kampanyası Son Gün 31 Aralık 2026",
@@ -15353,7 +15389,7 @@
     },
     "b229afc0867663a1a2d7": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı ile TOD 1 Aylık Eğlence Paketi",
@@ -15369,7 +15405,7 @@
     },
     "b2a441ad645a04d142e0": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı Altın Tefal Kampanyası",
@@ -15401,7 +15437,7 @@
     },
     "b2e82747115ef3b2a23a": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Nakit Akışınla Kazan",
@@ -15417,7 +15453,7 @@
     },
     "b32ccc113b1e377fedd3": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "ETS’deki Seçili Oteller ve Turlarda 7.500 TL’ye Varan MaxiPuan Fırsatı!",
@@ -15537,7 +15573,7 @@
     },
     "b5fed776d8a01e3d5662": {
       "first_seen": "2026-12-12T21:57:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Yapı Kredi",
       "title": "Koçtaş mağazalarında, 7-24 ay arası vadelerde geçerli Chippin ile %2,99 faizli World Pay Alışveriş Kredisi fırsatından yararlanın. Üstelik dosya ve sigorta masrafı yok!",
@@ -15569,7 +15605,7 @@
     },
     "b74e13d2b8e52fbb1f61": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Hangikredi Kampanyası",
@@ -15577,7 +15613,7 @@
     },
     "b7de446d888c72414b00": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "MACFit’de 1.000 TL MaxiPuan!",
@@ -15689,7 +15725,7 @@
     },
     "b9782f87a0dd40af863c": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Samsonite'ta 2.500 TL MaxiPuan!",
@@ -15697,7 +15733,7 @@
     },
     "b9a989e8506e9b96d9c8": {
       "first_seen": "2026-12-08T18:13:14+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Getir Finans",
       "title": "Getirde Getirpara",
@@ -15721,7 +15757,7 @@
     },
     "b9c10616c105937efc45": {
       "first_seen": "2026-12-02T01:53:54+00:00",
-      "last_seen": "2026-12-03T06:50:16+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "VakıfBank (Vakıfkart)",
       "title": "TROY ile 4 adet 1.500 TL ve üzeri akaryakıt alışverişinize 250 TL Worldpuan!",
@@ -15737,7 +15773,7 @@
     },
     "b9d5891a6d80fc0457ad": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "VakıfBank (Vakıfkart)",
       "title": "Faizsiz, Masrafsız Taksitli Nakit Avans fırsatı!",
@@ -15761,7 +15797,7 @@
     },
     "ba74339c75d9b9b8c1a9": {
       "first_seen": "2026-12-10T22:20:18+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "QNB Kart",
       "title": "JACK&JONES Mağazalarında Peşin Fiyatına 6 Taksit!",
@@ -15777,7 +15813,7 @@
     },
     "ba9486674f82eee490a3": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "adL’de Peşin Fiyatına 6 taksit fırsatı!",
@@ -15785,7 +15821,7 @@
     },
     "ba9a877fffdbe34499ce": {
       "first_seen": "2026-12-04T14:40:29+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "QNB Kart",
       "title": "Elektrikli Araç Şarj İstasyonlarında 500 TL'ye Varan ParaPuan Kazanın!",
@@ -15793,7 +15829,7 @@
     },
     "bb0296c0dab3cc4e7ac2": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "Findeks risk raporunuzun %50’si bizden!",
@@ -15865,7 +15901,7 @@
     },
     "bca019f557d7c8a47518": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Petlas Zirai Lastik Alimlarinda 3 Ay Vade",
@@ -15881,7 +15917,7 @@
     },
     "bcbc545067c9d2481427": {
       "first_seen": "2026-12-12T21:57:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Yapı Kredi",
       "title": "Setur'da geçerli Chippin ile %2,99 faizli 12 ay vadeye varan World Pay Alışveriş Kredisi fırsatından yararlanın. Üstelik dosya ve sigorta masrafı yok!",
@@ -15921,7 +15957,7 @@
     },
     "bdc93da3e060aa3c11f4": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "Oyun keyfinizin 150 TL’si bizden!",
@@ -15929,7 +15965,7 @@
     },
     "bdd42c1913d1e0001600": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Garanti BBVA",
       "title": "Esnafa Ozel Faizsiz Kredi Kampanyasi",
@@ -15977,7 +16013,7 @@
     },
     "be87a0b57e7b84d58efe": {
       "first_seen": "2026-11-01T13:03:33+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "QNB Kart",
       "title": "Hepsiburada'da peşin fiyatına 6 taksit!",
@@ -16065,7 +16101,7 @@
     },
     "c017d9a5864aa317d4cf": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Oysho mağazalarında vade farksız 6 taksit fırsatı!",
@@ -16113,7 +16149,7 @@
     },
     "c0dce6ef634814beeedb": {
       "first_seen": "2026-12-10T22:20:18+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı Mobilin Akbanklısı ile Getir İndirimi Son Gün 31 Aralık 2026",
@@ -16121,7 +16157,7 @@
     },
     "c186a37a2d23373ad9dd": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "Eğitim/sağlık harcamalarınızı ve vergi/sigorta ödemelerinizi faizsiz sonradan taksitlendirin!",
@@ -16153,7 +16189,7 @@
     },
     "c2507e1cc239d63d7b3b": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Lumberjack'ta peşin fiyatına 6 taksit fırsatı!",
@@ -16201,7 +16237,7 @@
     },
     "c2d2d7301a0ffcf8a56d": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Mobildenizden Size Ozel Ihtiyac Kredisi",
@@ -16225,7 +16261,7 @@
     },
     "c2fa4420406b60cbc5b8": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı ile A101 Mağazalarında 100 TL İndirim",
@@ -16249,7 +16285,7 @@
     },
     "c39354b74c5ce43a19e1": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Reebok'ta Peşin Fiyatına 6 taksit fırsatı!",
@@ -16321,7 +16357,7 @@
     },
     "c4382eb0381cb495c399": {
       "first_seen": "2026-12-03T06:50:16+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "Eğitim Ödemelerinize 3 taksit!",
@@ -16361,7 +16397,7 @@
     },
     "c51b081ab674c65e9d23": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Jimmy Key'de 400 TL MaxiPuan!",
@@ -16417,7 +16453,7 @@
     },
     "c65ada2513fae625c921": {
       "first_seen": "2026-10-01T12:55:16+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Garanti BBVA",
       "title": "Kampanyayı İncele",
@@ -16561,7 +16597,7 @@
     },
     "c8740dbe5132428da39c": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "QNB Kart",
       "title": "QNB Terminal Kadıköy Restoran Harcamalarında %10’dan Başlayan İndirim!",
@@ -16585,7 +16621,7 @@
     },
     "c9c1bfb25e8ea717b47d": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Afililere Ozel Kampanyalar",
@@ -16601,7 +16637,7 @@
     },
     "ca12e3c9eb9a9666da20": {
       "first_seen": "2026-12-12T21:57:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Yapı Kredi",
       "title": "1-31 Aralık 2026 tarihleri arasında Yapı Kredi'ye ilk kez müşteri olup X Premium Yıllık Paketi satın alın; hem mavi tikinizi alarak hesabınızı onaylatıp gelişmiş Grok hizmeti dahil pek çok analiz hizmetinden faydalanın, ",
@@ -16617,7 +16653,7 @@
     },
     "ca8fb592ff6ec4a5bdb3": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Aidat Odemeleriniz Icin 3000 Tlye Varan Nakit Iade",
@@ -16625,7 +16661,7 @@
     },
     "ca93b517214dbf6cf230": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Marks&Spencer'da 600 TL MaxiPuan Fırsatı",
@@ -16665,7 +16701,7 @@
     },
     "cb4b7803130864b2d1fc": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Sosyopix Doğum Günü Kampanyası",
@@ -16681,7 +16717,7 @@
     },
     "cb8df8f3da0e70fe1c5a": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Tarimsal Elektrik Faturalarina Vade Avantaji",
@@ -16689,7 +16725,7 @@
     },
     "cba7dec41979fc8ab3b4": {
       "first_seen": "2026-12-03T06:50:15+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Garanti BBVA",
       "title": "Kazancli Kasko Bonus Kampanyasi",
@@ -16745,7 +16781,7 @@
     },
     "cc21ba8a9522701e462c": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Sosyopix Kampanya",
@@ -16769,7 +16805,7 @@
     },
     "cc6a9efefe5fc7d39ee2": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Avukatlara Ozel Aylik 750 Tl Nakit Iade Firsati",
@@ -16777,7 +16813,7 @@
     },
     "cc989172fde3dd6a79b8": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Birikimlerinize Hoş Geldin Faizi ile değer katın!",
@@ -16801,7 +16837,7 @@
     },
     "ccf4b1d5523a408e32a4": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Bilet.com Yunan Adaları Kampanya",
@@ -16809,7 +16845,7 @@
     },
     "cd09de391810bab9332b": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Maje'de Vade Farksız 6 taksit fırsatı!",
@@ -16817,7 +16853,7 @@
     },
     "cd12b51b855829e14f23": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Petlas’ta 6 taksit fırsatı!",
@@ -16841,7 +16877,7 @@
     },
     "cda16dd114a7b2763241": {
       "first_seen": "2026-12-10T22:20:18+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "QNB Kart",
       "title": "Koton'da 300 TL ParaPuan ve 6 taksit!",
@@ -16881,7 +16917,7 @@
     },
     "cf9fb09f7ff65cd6062a": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Under Armour'da 1.000 TL MaxiPuan!",
@@ -16929,7 +16965,7 @@
     },
     "d0ba65f15400e96f4b3c": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Garanti BBVA",
       "title": "Musteri Ol Trendyol Go Kampanyasi",
@@ -16953,7 +16989,7 @@
     },
     "d132e355ddb134cb01c8": {
       "first_seen": "2026-10-07T13:07:44+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Tarimsal Elektrik Faturalarina 2 Aya Varan Vade Avantaji",
@@ -16985,7 +17021,7 @@
     },
     "d23dd1407e07c5c5cbe4": {
       "first_seen": "2026-09-05T10:24:03+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "World (Yapı Kredi Kart)",
       "title": "World Mobilin Firsatlar Dunyasi Yenilendi",
@@ -16993,7 +17029,7 @@
     },
     "d26825978ea6db8be024": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "MüzeKart’ınız bizden!",
@@ -17049,7 +17085,7 @@
     },
     "d319cac2c330cfde554f": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "lululemon'da Peşin Fiyatına 6 taksit!",
@@ -17065,7 +17101,7 @@
     },
     "d358cea90c36cfc78cb5": {
       "first_seen": "2026-12-12T21:57:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Yapı Kredi",
       "title": "Mevduatınızı vade beklemeden değerlendirirken tüm bankacılık işlemlerinizi özgürce yapmak için Yapı Kredi Mobil’den müşteri olduktan sonra Sınırsız Hesap açın, %39,75 oranında hoş geldin faizi fırsatını kaçırmayın.",
@@ -17113,7 +17149,7 @@
     },
     "d3c3db0249c642b9f488": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Sosyopixte Indirim Ayricaligi",
@@ -17121,7 +17157,7 @@
     },
     "d422f48a83ab648c70f5": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "MAC/One’da 1.500 TL MaxiPuan!",
@@ -17145,7 +17181,7 @@
     },
     "d49873c64fa99bc7e571": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Tiktak Araç Kiralama Kampanyası",
@@ -17193,7 +17229,7 @@
     },
     "d5a3b198b9a58f921547": {
       "first_seen": "2026-11-01T13:03:33+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Davet Et Kazan Yakınlarınızı Akbanklı olmaya davet edin Son Gün 30 Kasım 2026 Yeni",
@@ -17209,7 +17245,7 @@
     },
     "d5c4896f851ead4b849e": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "%0 Faizli Taksitli Avans Kampanyası",
@@ -17225,7 +17261,7 @@
     },
     "d5d73fa3469638ac11cb": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Mobildenize Ozel Tiktakta 1000 Tl Indirim",
@@ -17369,7 +17405,7 @@
     },
     "d8dec0cda14cf293afd4": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Balyem Yem Alimlarinda 3 Ay Vade",
@@ -17457,7 +17493,7 @@
     },
     "da475c02b2e76135fa02": {
       "first_seen": "2026-10-30T12:35:56+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "2 Ay Faizsiz 30000 Tl Ye Varan Nakit Avans Kampanyasi",
@@ -17521,7 +17557,7 @@
     },
     "db3caf54c7967b523ec0": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Sportive'de 1.000 TL'ye varan MaxiPuan!",
@@ -17569,7 +17605,7 @@
     },
     "dc3ed18d6c6dd5ab5bbe": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Akbank Kart Market Kampanyası",
@@ -17641,7 +17677,7 @@
     },
     "dd71aad0529178a9f759": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı Ücretsiz Havale Avantajı",
@@ -17745,7 +17781,7 @@
     },
     "df230c924d6d4c5c4f24": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "POS Üye İşyeri Kampanyası Son Gün 31 Ağustos 2026",
@@ -17769,7 +17805,7 @@
     },
     "df98adbdb76c5eac7ede": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "Decathlon’da peşin fiyatına 6 taksit fırsatı!",
@@ -17825,7 +17861,7 @@
     },
     "e15faf6cac2e4e102c46": {
       "first_seen": "2026-12-12T21:57:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Yapı Kredi",
       "title": "Troy Online’da yapacağınız alışverişinizi Yapı Kredi Alışveriş Kredisi ile tamamlayın, 3 ay vadeye kadar %2,25 faiz fırsatından yararlanın. Üstelik dosya ve sigorta masrafı yok!",
@@ -17945,7 +17981,7 @@
     },
     "e341015304604cc86e03": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Seçili Okullarda 4 taksit!",
@@ -17953,7 +17989,7 @@
     },
     "e36298d9df2a4c1a0795": {
       "first_seen": "2026-12-03T06:50:16+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "Tarım Kredi Kooperatiflerinde 600 TL İndirim!",
@@ -17993,7 +18029,7 @@
     },
     "e49679a170553b2dc8dd": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "M.A.C Cosmetics’de 400 TL MaxiPuan!",
@@ -18001,7 +18037,7 @@
     },
     "e4a430eb3877665b640a": {
       "first_seen": "2026-11-18T15:32:45+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Akbanklı Kadınlar Akbanklı Kadınlar Platformu’na özel e-ticaret indirimi Son Gün 30 Kasım 2026",
@@ -18033,7 +18069,7 @@
     },
     "e503dbec7054404684e3": {
       "first_seen": "2026-12-02T01:53:54+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "World (Yapı Kredi Kart)",
       "title": "Uttsli Aracinizla Opet Istasyonlarinda World Pay Ile Odeme Yapmak Cok Kolay",
@@ -18041,7 +18077,7 @@
     },
     "e51eb503c455a668fa76": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Reebok'ta 350 TL MaxiPuan!",
@@ -18097,7 +18133,7 @@
     },
     "e60b371a8506f9d2aba3": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Otomatik Fatura Odeme Afili Bankacilikta",
@@ -18161,7 +18197,7 @@
     },
     "e6e28baf7ad4b7106987": {
       "first_seen": "2026-12-07T18:59:43+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Otomatik Fatura Talimatlariniza 700 Tlye Varan Maxipuan",
@@ -18185,7 +18221,7 @@
     },
     "e7246a7e42c0b491b7b6": {
       "first_seen": "2026-11-16T15:30:30+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "QNB",
       "title": "Iphone Duo Kazanma Sansi Qnb Mobilde 23045",
@@ -18193,7 +18229,7 @@
     },
     "e7608c9fc2eae9d38e19": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Mavi'de 500 TL'ye Varan MaxiPuan!",
@@ -18241,7 +18277,7 @@
     },
     "e8c318cc6652d32d1d46": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Dijital Platform Kampanyası",
@@ -18249,7 +18285,7 @@
     },
     "e8fe5378aecbcd54f30f": {
       "first_seen": "2026-12-12T21:57:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Yapı Kredi",
       "title": "KOBİ Kampanyaları",
@@ -18297,7 +18333,7 @@
     },
     "e9c00c2711e9671b7f91": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Akbank’a özel Denebunu Sürpriz Kutu hediyesi",
@@ -18329,7 +18365,7 @@
     },
     "ea0fba4884db92a3f48a": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Kart Kampanyalari",
@@ -18337,7 +18373,7 @@
     },
     "ea2e91726dbc4bbaf6fe": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Ticari Borç Transferi Kredisi Kampanyası",
@@ -18401,7 +18437,7 @@
     },
     "eb06769fc2218b7db132": {
       "first_seen": "2026-10-24T10:44:38+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "Vergi Ödemelerinize 4’e Varan Taksit!",
@@ -18417,7 +18453,7 @@
     },
     "eb3ae766b9f214fb8810": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Garanti BBVA",
       "title": "Yakinini Davet Et Kampanyasi",
@@ -18513,7 +18549,7 @@
     },
     "ecbfd2630b145e61c5dc": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Yatsan’da 2.000 TL MaxiPuan!",
@@ -18521,7 +18557,7 @@
     },
     "ecea0a6d2a88a16e0d75": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı ile Getir’de İndirim",
@@ -18561,7 +18597,7 @@
     },
     "ee264658678a2e571d65": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "%0 faizli 25.000 TL’ye kadar Taksitli Nakit Avans!",
@@ -18785,7 +18821,7 @@
     },
     "f10f01c2bbc0f641da67": {
       "first_seen": "2026-11-09T15:50:52+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "DenizBank Kampanyaları",
@@ -18793,7 +18829,7 @@
     },
     "f12694c447bc963e332a": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Halkbank",
       "title": "Detaylı Bilgi",
@@ -18801,7 +18837,7 @@
     },
     "f12b48a7557191348c06": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "%0 faiz oranlı Taksitli Artı Para fırsatı",
@@ -18809,7 +18845,7 @@
     },
     "f12ca26b56dc611371b6": {
       "first_seen": "2026-12-12T21:57:07+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Yapı Kredi",
       "title": "1-31 Aralık 2026 tarihleri arasında \"SUPERKART\" kodu ile ilk kez Yapı Kredi Mobil'den müşteri olup yakınlarınızı davet edin, getirdiğiniz müşteri kadar kart borcunuz kendini ödesin. Toplamda 20.000 TL’ye varan ekstre ind",
@@ -18881,7 +18917,7 @@
     },
     "f2e2039e880cee21544d": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "Kitap keyfinizin 250 TL'si ve 1 kitap bizden!",
@@ -18921,7 +18957,7 @@
     },
     "f3cf53681cee28d6f22f": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Enpara.com",
       "title": "Tiyatro keyfinizin 250 TL’si bizden!",
@@ -18929,7 +18965,7 @@
     },
     "f3de4191eb4815c370ad": {
       "first_seen": "2026-12-10T22:20:18+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "VakıfBank (Vakıfkart)",
       "title": "Restoran harcamalarınızda %20'ye varan indirim!",
@@ -18953,7 +18989,7 @@
     },
     "f4ec5048d597a6ac6c5e": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Ozelbeslenmecomda Indirim",
@@ -18985,7 +19021,7 @@
     },
     "f58472e962334ae57b26": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı Ücretsiz Limit Üstü Para Çekme Avantajı",
@@ -19153,7 +19189,7 @@
     },
     "f7a8f58915af27f170d8": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Üniversiteli Akbanklı Genç Akbanklı Stablex Kampanyası Son Gün 30 Ağustos 2026",
@@ -19177,7 +19213,7 @@
     },
     "f7d52c75e723941752e2": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "DenizBank",
       "title": "Denizbank Maximum Donemi",
@@ -19273,7 +19309,7 @@
     },
     "f92779c2c90c563fe53c": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Akbanklı Kadınlar Platformu’na Özel Kazandıran Harçlık Hesap!",
@@ -19337,7 +19373,7 @@
     },
     "fa19eae93b4cec88f6f5": {
       "first_seen": "2026-09-04T11:03:23+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "DenizBank",
       "title": "Denizbank Business Kartla Harcadikca Kazandiran Firsat",
@@ -19377,7 +19413,7 @@
     },
     "fac3acefcadc53bc81e5": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Zara Home Mağazalarında Vade Farksız 6 taksit!",
@@ -19417,7 +19453,7 @@
     },
     "fb2c0cc0911ee229e550": {
       "first_seen": "2026-09-25T11:37:08+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Akbank",
       "title": "Akbanklı Kadınlar Platformu’na Özel Beije Deneme Paketi Hediye",
@@ -19433,7 +19469,7 @@
     },
     "fb341c421d67494d9950": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Bilet.com Etkinlik Kampanyası",
@@ -19449,7 +19485,7 @@
     },
     "fb7d4a73036ff466b3df": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "Mobilin Akbanklısı FLO Kampanyası",
@@ -19473,7 +19509,7 @@
     },
     "fbe8ddacb4b39d20e24c": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Deniz Bonus",
       "title": "Toyzz Shop’ta Peşin Fiyatına 5 taksit fırsatı!",
@@ -19481,7 +19517,7 @@
     },
     "fc04a6d1a2a51497c8d3": {
       "first_seen": "2026-12-04T14:40:29+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "QNB Kart",
       "title": "Zara, Massimo Dutti, Oysho, Bershka, Pull&Bear, Stradivarius, Lefties ve Zara Home mağazalarında 1.000 TL ParaPuan!",
@@ -19545,7 +19581,7 @@
     },
     "fd6e0c1f512073a30658": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Akbank",
       "title": "English Home Kampanyası",
@@ -19553,7 +19589,7 @@
     },
     "fdaec385312fe5041a3c": {
       "first_seen": "2026-12-06T15:32:09+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": true,
       "source": "Deniz Bonus",
       "title": "%100 Capri'de Vade Farksız 6 taksit fırsatı!",
@@ -19585,7 +19621,7 @@
     },
     "fea555b838f7e5b201db": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Getir Finans",
       "title": "hesap kartınla spotify harcamana %20 anında nakit iade son gün: 31 Ağustos 2026",
@@ -19641,7 +19677,7 @@
     },
     "ff4da645709b7ad53652": {
       "first_seen": "2026-08-19T06:58:02+00:00",
-      "last_seen": "2026-12-13T21:14:39+00:00",
+      "last_seen": "2026-12-15T01:17:48+00:00",
       "notified": false,
       "source": "Garanti BBVA",
       "title": "Enterprise Kampanyasi",
